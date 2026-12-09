@@ -6,6 +6,14 @@
     <title>OK Software</title>
     <meta name="description" content="Small, calm apps for the Mac by OK Software.">
     <link rel="stylesheet" href="yonder/style.css">
+    <style>
+        .apps { display: grid; gap: 16px; padding: 24px 0 48px; }
+        .app { display: flex; gap: 18px; align-items: center; color: inherit; }
+        .app:hover { text-decoration: none; border-color: var(--accent); }
+        .app img { width: 64px; height: 64px; flex: none; }
+        .app h3 { color: var(--accent); }
+        .app p { margin-bottom: 0; }
+    </style>
 </head>
 <body>
     <div class="wrap narrow">
@@ -18,10 +26,13 @@
             <p class="lede">Small, calm apps for the Mac.</p>
         </header>
 
-        <section class="features">
-            <a class="feature" href="yonder/">
-                <h3>Yonder</h3>
-                <p>A menu bar app that reminds you to rest your eyes: every 20 minutes, look 20 feet away for 20 seconds.</p>
+        <section class="apps">
+            <a class="feature app" href="yonder/">
+                <img src="yonder/icon.png" alt="">
+                <div>
+                    <h3>Yonder</h3>
+                    <p>A menu bar app that reminds you to rest your eyes: every 20 minutes, look 20 feet away for 20 seconds.</p>
+                </div>
             </a>
         </section>
 
