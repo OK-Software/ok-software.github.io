@@ -126,6 +126,14 @@ h1 {
     filter: brightness(1.06);
 }
 
+/* Before release, scripts/publish-site.sh shows the store button as this label. */
+.button.soon {
+    background: var(--surface);
+    color: var(--muted);
+    border: 1px solid var(--line);
+    cursor: default;
+}
+
 .fine {
     font-size: 14px;
     color: var(--muted);
@@ -219,8 +227,35 @@ details {
 }
 
 details summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
     cursor: pointer;
     font-weight: 600;
+    list-style: none;
+}
+
+details summary::-webkit-details-marker {
+    display: none;
+}
+
+/* A chevron that points down when closed and up when open. */
+details summary::after {
+    content: "";
+    flex: none;
+    width: 7px;
+    height: 7px;
+    margin: -4px 4px 0 0;
+    border-right: 2px solid var(--muted);
+    border-bottom: 2px solid var(--muted);
+    transform: rotate(45deg);
+    transition: transform 0.2s ease;
+}
+
+details[open] summary::after {
+    margin-top: 4px;
+    transform: rotate(-135deg);
 }
 
 details p,
